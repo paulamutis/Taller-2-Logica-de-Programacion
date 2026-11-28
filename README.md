@@ -1,3 +1,11 @@
 # Talleres
-Los ejercicios estan en la carpeta "taller 2...."
+Estudiante: Paula Andrea Mutis Pineda 
+
+Ficha:
+
+3601847
+
+#Descripcion 
+
+Desarrollo de los 6 talleres de algoritmos 
 
