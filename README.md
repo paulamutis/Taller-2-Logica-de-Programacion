@@ -15,3 +15,5 @@ Desarrollo de los 6 talleres de algoritmos
 04. [taller 4](https://github.com/paulamutis/Taller-2-Logica-de-Programacion/blob/main/Taller%204%20Tipos%20de%20Datos%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n.docx)
 05. [taller 5](https://github.com/paulamutis/Taller-2-Logica-de-Programacion/blob/main/Taller%205%20Pruebas%20de%20Escritorio%20en%20L%C3%B3gica%20de%20Programaci%C3%B3n.docx)
 06. [taller 6](https://github.com/paulamutis/Taller-2-Logica-de-Programacion/blob/main/Taller%206.docx)
+07. [tablas de verdad] (https://github.com/paulamutis/Taller-2-Logica-de-Programacion/blob/main/tablas%20de%20verdad.xlsx)
+  
