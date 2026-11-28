@@ -1,3 +1,3 @@
-# Taller-2-Logica-de-Programacion
+# Talleres
 Los ejercicios estan en la carpeta "taller 2...."
 
